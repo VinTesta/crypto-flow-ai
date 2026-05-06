@@ -1,0 +1,4 @@
+# Adicione aqui as dependencias Python do projeto.
+numpy
+pandas
+matplotlib
